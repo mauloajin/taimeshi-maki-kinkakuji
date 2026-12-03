@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "極上の鯛めし 槇 金閣寺店｜Japanese food restaurant",
+    "weeklyHours": {
+      "日曜日の営業時間": "11:00-15:00, 17:30-20:00",
+      "月曜日の営業時間": "11:00-15:00, 17:30-20:00",
+      "火曜日の営業時間": "11:00-15:00, 17:30-20:00",
+      "水曜日の営業時間": "11:00-15:00, 17:30-20:00",
+      "木曜日の営業時間": "11:00-15:00, 17:30-20:00",
+      "金曜日の営業時間": "11:00-15:00, 17:30-20:00",
+      "土曜日の営業時間": "11:00-15:00, 17:30-20:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=5529843028245194218"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=5529843028245194218",
+    "https://taimeshi-maki.com/"
+  ],
+  "photoSource": {
+    "folder": "1Lbir4resH5xwnvRF76H1XiwZOGw3pyiz",
+    "hero": {
+      "driveId": "1hEunSp2KmfNTttXmrOK1-YEocxGM1cas",
+      "title": "IMG_3749.PNG",
+      "width": 1179,
+      "height": 1076
+    },
+    "detail": {
+      "driveId": "1xllSD6WnR1yJn5skIRAaXR550nrUQwgK",
+      "title": "IMG_3750.PNG",
+      "width": 1179,
+      "height": 1035
+    }
+  },
+  "omissions": [
+    "グループ公式のメイン料理写真・価格は高瀬川店用と明記。金閣寺店へ価格転用しない。",
+    "グループ公式金閣寺店11〜15頃のみ、Googleは夜17:30〜20あり。Google優先、夜は電話確認を添える。",
+    "Instagram URLはGoogle投稿・既存店舗資料由来。直接HTTPは環境DNS制限、Web経由もInstagram取得不可のためプロフィール本文は未検証。公開前の最終URL確認は親へ引き継ぎ。",
+    "通常営業時間はGoogle CSVを優先しJP・ENを統一。公式・予約媒体の差分は顧客向け本文に調査報告として掲載しない。"
+  ]
+}
